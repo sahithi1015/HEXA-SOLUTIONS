@@ -1,0 +1,12 @@
+import numpy as np
+arr = np.arange(1, 11)
+print("Original Array:")
+print(arr)
+matrix = arr.reshape(2, 5)
+print("\n2x5 Matrix:")
+print(matrix)
+print("\nMean:", np.mean(arr))
+print("Median:", np.median(arr))
+print("Standard Deviation:", np.std(arr))
+print("\nElements at Even Indices:")
+print(arr[::2])
